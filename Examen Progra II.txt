@@ -1,0 +1,6 @@
+﻿Compilación iniciada a las 02:58 p. m....
+1>------ Operación Compilar iniciada: Proyecto: Examen1, configuración: Debug Any CPU ------
+1>  Omitiendo analizadores para acelerar la compilación. Puede ejecutar los comandos "Build" o "Rebuild" para ejecutar los analizadores.
+1>  Examen1 -> C:\Users\Tony Bonilla\Desktop\Programacion 2\Examen1\bin\Debug\net10.0\Examen1.dll
+========== Compilación: 1 correcto, 0 erróneo, 0 actualizado, 0 omitido ==========
+========== Compilar completado a las 02:58 p. m. y tardó 01.027 segundos ==========
